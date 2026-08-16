@@ -27,7 +27,7 @@ flow-based and LLM-assisted intrusion detection.
 | 2026 | Parameter-Efficient LLMs for Flow-Based Intrusion Detection | IFIP SEC 2026 |
 | 2026 | ADVIS-G: An Adversarially Defended IDS for Smart Grids Using Deep Learning | KI – Künstliche Intelligenz |
 | 2026 | Recurrent Biases and Fallacies in Dataset-Driven Intrusion Detection Research | CARS 2025 |
-| 2025 | Virtualized Real-Time Flow-based IDPS for Modbus/TCP Traffic *(accepted)* | ICCFN |
+| 2025 | Virtualized Real-Time Flow-based IDPS for Modbus/TCP Traffic | ICCFN |
 | 2025 | AI-Based Anomaly Detection for Enhanced Cybersecurity in IoT Networks | CSNet 2025 |
 | 2025 | HyLLM-IDS: A Hybrid LLM-Assisted IDS Framework for Cyber-Physical Systems | SAFECOMP 2025 |
 | 2025 | AI-driven Anomaly Detection with ICS Protocols in Smart Grids | IFIP Networking 2025 |
