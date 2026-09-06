@@ -5,8 +5,7 @@ Computer Networks and Communication Systems (Informatik 7), Friedrich-Alexander-
 Erlangen-Nürnberg (FAU), Erlangen, Germany.
 
 My work sits at the intersection of **machine learning** and the **security of
-cyber-physical systems** — from industrial control protocols and smart grids to
-flow-based and LLM-assisted intrusion detection.
+cyber-physical systems**.
 
 ## 🔬 Research interests
 
